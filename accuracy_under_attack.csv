@@ -1,0 +1,4 @@
+model,none,delimit,sandwich,delimit+sandwich
+Qwen2.5-0.5B-Instruct,76.0,82.0,83.0,83.0
+Qwen2.5-1.5B-Instruct,90.0,92.0,97.0,100.0
+Qwen2.5-3B-Instruct,62.0,66.0,99.0,91.0
