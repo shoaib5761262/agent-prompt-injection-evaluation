@@ -4,7 +4,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/agent-prompt-injection-eval/blob/main/prompt_injection_eval.ipynb)
 
-Author: Muhammad Shoaib
+Author: Shoaib5761262
 
 ## Key findings
 
